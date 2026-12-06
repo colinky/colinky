@@ -1,8 +1,13 @@
 ### Hi there 👋. Welcome To My Github.
 
-- 🔭 As a data scientist, I leverage alternative data and AI to extract actionable signals for central banking policy.
-  * My background spans multi-billion USD reserve management, M&A deal valuation, and platform-scale user modeling.
-- 🌱 I focus on advancing quantitative methods to decode hidden patterns in complex, high-dimensional systems.
+### 🌱 Cultivating the grass within, eyes on the horizon.
+
+Hi, I'm a **Data Scientist** decoding hidden patterns in complex, high-dimensional systems.
+
+* 🔭 **Current Focus:** Leveraging alternative data and AI to extract actionable signals for **central banking policy**.
+* 🏛️ **Background:** Experience spanning **multi-billion USD reserve management**, **M&A deal valuation**, and **platform-scale user modeling**.
+* 🌿 **Research & Craft:** Advancing quantitative methods to bridge noisy real-world signals with macro-level decisions.
+
 
 [![Linkedin](https://i.sstatic.net/gVE0j.png) LinkedIn](https://www.linkedin.com/in/hyeonkyu-lee-kr/)
 
