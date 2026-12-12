@@ -1,8 +1,6 @@
-### Hi there 👋. Welcome To My Github.
+### Hi there 👋. Welcome To My Github. 
 
-### 🌱 Cultivating the grass within, eyes on the horizon.
-
-Hi, I'm a **Data Scientist** decoding hidden patterns in complex, high-dimensional systems.
+## I'm a **Data Scientist** decoding hidden patterns in complex, high-dimensional systems.
 
 * 🔭 **Current Focus:** Leveraging alternative data and AI to extract actionable signals for **central banking policy**.
 * 🏛️ **Background:** Experience spanning **multi-billion USD reserve management**, **M&A deal valuation**, and **platform-scale user modeling**.
